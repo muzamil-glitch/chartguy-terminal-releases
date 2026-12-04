@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:15:51Z",
+ "updated": "2026-12-04T21:08:25Z",
  "licence": "US Government work, public domain. Compiled by Chart Guy Data.",
  "note": "Legacy futures-only report. Net = long - short.",
  "markets": {
@@ -8731,6 +8731,14 @@
     "noncomm_net": -184828,
     "comm_net": 181292,
     "open_interest": 490923
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 61477,
+    "noncomm_short": 228858,
+    "noncomm_net": -167381,
+    "comm_net": 166413,
+    "open_interest": 492351
    }
   ],
   "WTI_CRUDE": [
@@ -17461,6 +17469,14 @@
     "noncomm_net": 52435,
     "comm_net": -76248,
     "open_interest": 1823549
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 287747,
+    "noncomm_short": 246157,
+    "noncomm_net": 41590,
+    "comm_net": -55915,
+    "open_interest": 1850112
    }
   ],
   "SILVER": [
@@ -26191,6 +26207,14 @@
     "noncomm_net": 15839,
     "comm_net": -27426,
     "open_interest": 116578
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 35221,
+    "noncomm_short": 20694,
+    "noncomm_net": 14527,
+    "comm_net": -26201,
+    "open_interest": 107794
    }
   ],
   "GOLD": [
@@ -34921,6 +34945,14 @@
     "noncomm_net": 157349,
     "comm_net": -180800,
     "open_interest": 373563
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 205002,
+    "noncomm_short": 53764,
+    "noncomm_net": 151238,
+    "comm_net": -171590,
+    "open_interest": 349733
    }
   ],
   "CAD": [
@@ -43651,6 +43683,14 @@
     "noncomm_net": -34971,
     "comm_net": 47839,
     "open_interest": 395468
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 70597,
+    "noncomm_short": 135692,
+    "noncomm_net": -65095,
+    "comm_net": 76434,
+    "open_interest": 353774
    }
   ],
   "CHF": [
@@ -52381,6 +52421,14 @@
     "noncomm_net": -4035,
     "comm_net": 17334,
     "open_interest": 145682
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 25171,
+    "noncomm_short": 33423,
+    "noncomm_net": -8252,
+    "comm_net": 17254,
+    "open_interest": 138982
    }
   ],
   "MXN": [
@@ -61111,6 +61159,14 @@
     "noncomm_net": 25569,
     "comm_net": -25191,
     "open_interest": 307482
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 100895,
+    "noncomm_short": 73509,
+    "noncomm_net": 27386,
+    "comm_net": -24458,
+    "open_interest": 313307
    }
   ],
   "GBP": [
@@ -69841,6 +69897,14 @@
     "noncomm_net": -36613,
     "comm_net": 52214,
     "open_interest": 258288
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 65930,
+    "noncomm_short": 101945,
+    "noncomm_net": -36015,
+    "comm_net": 53955,
+    "open_interest": 281929
    }
   ],
   "JPY": [
@@ -78571,6 +78635,14 @@
     "noncomm_net": 139718,
     "comm_net": -134889,
     "open_interest": 477275
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 230603,
+    "noncomm_short": 139988,
+    "noncomm_net": 90615,
+    "comm_net": -78376,
+    "open_interest": 458509
    }
   ],
   "USD_INDEX": [
@@ -87301,6 +87373,14 @@
     "noncomm_net": 13151,
     "comm_net": -15310,
     "open_interest": 53875
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 33421,
+    "noncomm_short": 20919,
+    "noncomm_net": 12502,
+    "comm_net": -14615,
+    "open_interest": 52686
    }
   ],
   "EUR": [
@@ -96031,6 +96111,14 @@
     "noncomm_net": -122904,
     "comm_net": 93824,
     "open_interest": 926089
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 237157,
+    "noncomm_short": 332251,
+    "noncomm_net": -95094,
+    "comm_net": 62808,
+    "open_interest": 914133
    }
   ],
   "NZD": [
@@ -104737,6 +104825,14 @@
     "noncomm_net": -63214,
     "comm_net": 66809,
     "open_interest": 170016
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 17914,
+    "noncomm_short": 76672,
+    "noncomm_net": -58758,
+    "comm_net": 63515,
+    "open_interest": 168951
    }
   ],
   "BITCOIN": [
@@ -108347,6 +108443,14 @@
     "noncomm_net": 2519,
     "comm_net": -2233,
     "open_interest": 16679
+   },
+   {
+    "date": "2026-12-01",
+    "noncomm_long": 13732,
+    "noncomm_short": 10776,
+    "noncomm_net": 2956,
+    "comm_net": -2755,
+    "open_interest": 16424
    }
   ]
  }

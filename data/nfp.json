@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:15:51Z",
+ "updated": "2026-12-04T21:08:25Z",
  "licence": "US Government work, public domain. Compiled by Chart Guy Data.",
  "note": "Latest revised values. first_print is recorded from the first time this pipeline saw a release.",
  "rows": [
@@ -2129,25 +2129,40 @@
   },
   {
    "period": "2026-09",
-   "nfp_change_k": 60.0,
-   "nfp_level_k": 159128.0,
+   "nfp_change_k": 3.0,
+   "nfp_level_k": 159071.0,
    "unemployment_rate": 4.2,
-   "ahe_mom_pct": 0.26,
-   "ahe_yoy_pct": 3.16,
+   "ahe_mom_pct": 0.32,
+   "ahe_yoy_pct": 3.22,
    "release_time_utc": null
   },
   {
    "period": "2026-10",
-   "nfp_change_k": 165.0,
-   "nfp_level_k": 159293.0,
+   "nfp_change_k": 144.0,
+   "nfp_level_k": 159215.0,
    "unemployment_rate": 4.1,
    "ahe_mom_pct": 0.37,
-   "ahe_yoy_pct": 3.12,
+   "ahe_yoy_pct": 3.18,
    "first_print": {
     "captured": "2026-11-06T19:39:08Z",
     "nfp_change_k": 165.0,
     "unemployment_rate": 4.1,
     "ahe_mom_pct": 0.37
+   },
+   "release_time_utc": null
+  },
+  {
+   "period": "2026-11",
+   "nfp_change_k": -6.0,
+   "nfp_level_k": 159209.0,
+   "unemployment_rate": 4.0,
+   "ahe_mom_pct": 0.21,
+   "ahe_yoy_pct": 2.97,
+   "first_print": {
+    "captured": "2026-12-04T21:08:27Z",
+    "nfp_change_k": -6.0,
+    "unemployment_rate": 4.0,
+    "ahe_mom_pct": 0.21
    },
    "release_time_utc": null
   }
