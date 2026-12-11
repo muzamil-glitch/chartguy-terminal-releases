@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:32:10Z",
+ "updated": "2026-12-11T06:06:29Z",
  "sources": {
   "bls_schedule": {
    "ok": false,
@@ -15,7 +15,7 @@
    "ok": true,
    "rows": {
     "nfp": 239,
-    "cpi": 237
+    "cpi": 238
    }
   },
   "cftc_cot": {

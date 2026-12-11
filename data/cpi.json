@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:32:10Z",
+ "updated": "2026-12-11T06:06:29Z",
  "licence": "US Government work, public domain. Compiled by Chart Guy Data.",
  "note": "Latest revised values. first_print is recorded from the first time this pipeline saw a release.",
  "rows": [
@@ -1910,6 +1910,21 @@
     "cpi_yoy_pct": null,
     "core_mom_pct": 0.3,
     "core_yoy_pct": null
+   },
+   "release_time_utc": null
+  },
+  {
+   "period": "2026-11",
+   "cpi_mom_pct": -0.08,
+   "cpi_yoy_pct": 3.68,
+   "core_mom_pct": 0.24,
+   "core_yoy_pct": 2.89,
+   "first_print": {
+    "captured": "2026-12-11T06:06:30Z",
+    "cpi_mom_pct": -0.08,
+    "cpi_yoy_pct": 3.68,
+    "core_mom_pct": 0.24,
+    "core_yoy_pct": 2.89
    },
    "release_time_utc": null
   }
