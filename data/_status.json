@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:15:30Z",
+ "updated": "2026-12-24T19:11:08Z",
  "sources": {
   "bls_schedule": {
    "ok": false,
@@ -21,19 +21,19 @@
   "cftc_cot": {
    "ok": true,
    "markets": {
-    "AUD": 1095,
-    "WTI_CRUDE": 1095,
-    "SILVER": 1095,
-    "GOLD": 1095,
-    "CAD": 1095,
-    "CHF": 1095,
-    "MXN": 1095,
-    "GBP": 1095,
-    "JPY": 1095,
-    "USD_INDEX": 1095,
-    "EUR": 1095,
-    "NZD": 1092,
-    "BITCOIN": 455
+    "AUD": 1096,
+    "WTI_CRUDE": 1096,
+    "SILVER": 1096,
+    "GOLD": 1096,
+    "CAD": 1096,
+    "CHF": 1096,
+    "MXN": 1096,
+    "GBP": 1096,
+    "JPY": 1096,
+    "USD_INDEX": 1096,
+    "EUR": 1096,
+    "NZD": 1093,
+    "BITCOIN": 456
    }
   }
  }
