@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T20:08:51Z",
+ "updated": "2027-01-01T20:23:51Z",
  "licence": "US Government work, public domain. Compiled by Chart Guy Data.",
  "note": "Latest revised values. first_print is recorded from the first time this pipeline saw a release.",
  "rows": [
   {
-   "period": "2007-01",
+   "period": "2008-01",
    "cpi_mom_pct": null,
    "cpi_yoy_pct": null,
    "core_mom_pct": null,
@@ -12,187 +12,91 @@
    "release_time_utc": null
   },
   {
-   "period": "2007-02",
-   "cpi_mom_pct": 0.39,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.26,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-03",
-   "cpi_mom_pct": 0.52,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.14,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-04",
-   "cpi_mom_pct": 0.3,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.16,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-05",
-   "cpi_mom_pct": 0.41,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.15,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-06",
-   "cpi_mom_pct": 0.23,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.16,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-07",
-   "cpi_mom_pct": 0.18,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.18,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-08",
-   "cpi_mom_pct": 0.03,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.16,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-09",
-   "cpi_mom_pct": 0.42,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.21,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-10",
-   "cpi_mom_pct": 0.31,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.25,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-11",
-   "cpi_mom_pct": 0.79,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.27,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-12",
-   "cpi_mom_pct": 0.29,
-   "cpi_yoy_pct": null,
-   "core_mom_pct": 0.24,
-   "core_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2008-01",
-   "cpi_mom_pct": 0.34,
-   "cpi_yoy_pct": 4.28,
-   "core_mom_pct": 0.28,
-   "core_yoy_pct": 2.47,
-   "release_time_utc": null
-  },
-  {
    "period": "2008-02",
    "cpi_mom_pct": 0.24,
-   "cpi_yoy_pct": 4.03,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.08,
-   "core_yoy_pct": 2.27,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-03",
    "cpi_mom_pct": 0.36,
-   "cpi_yoy_pct": 3.98,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.22,
-   "core_yoy_pct": 2.35,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-04",
    "cpi_mom_pct": 0.23,
-   "cpi_yoy_pct": 3.94,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.07,
-   "core_yoy_pct": 2.26,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-05",
    "cpi_mom_pct": 0.59,
-   "cpi_yoy_pct": 4.18,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.18,
-   "core_yoy_pct": 2.31,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-06",
    "cpi_mom_pct": 1.05,
-   "cpi_yoy_pct": 5.02,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.23,
-   "core_yoy_pct": 2.41,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-07",
    "cpi_mom_pct": 0.71,
-   "cpi_yoy_pct": 5.6,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.25,
-   "core_yoy_pct": 2.51,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-08",
    "cpi_mom_pct": -0.15,
-   "cpi_yoy_pct": 5.37,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.2,
-   "core_yoy_pct": 2.54,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-09",
    "cpi_mom_pct": 0.09,
-   "cpi_yoy_pct": 4.94,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.15,
-   "core_yoy_pct": 2.47,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-10",
    "cpi_mom_pct": -0.86,
-   "cpi_yoy_pct": 3.66,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.03,
-   "core_yoy_pct": 2.22,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-11",
    "cpi_mom_pct": -1.77,
-   "cpi_yoy_pct": 1.07,
+   "cpi_yoy_pct": null,
    "core_mom_pct": 0.07,
-   "core_yoy_pct": 2.0,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {
    "period": "2008-12",
    "cpi_mom_pct": -0.82,
-   "cpi_yoy_pct": 0.09,
+   "cpi_yoy_pct": null,
    "core_mom_pct": -0.01,
-   "core_yoy_pct": 1.76,
+   "core_yoy_pct": null,
    "release_time_utc": null
   },
   {

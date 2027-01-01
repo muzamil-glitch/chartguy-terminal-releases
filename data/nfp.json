@@ -1,123 +1,15 @@
 {
- "updated": "2026-12-31T20:08:51Z",
+ "updated": "2027-01-01T20:23:51Z",
  "licence": "US Government work, public domain. Compiled by Chart Guy Data.",
  "note": "Latest revised values. first_print is recorded from the first time this pipeline saw a release.",
  "rows": [
   {
-   "period": "2007-01",
-   "nfp_change_k": null,
-   "nfp_level_k": 137472.0,
-   "unemployment_rate": 4.6,
-   "ahe_mom_pct": null,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-02",
-   "nfp_change_k": 88.0,
-   "nfp_level_k": 137560.0,
-   "unemployment_rate": 4.5,
-   "ahe_mom_pct": 0.44,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-03",
-   "nfp_change_k": 224.0,
-   "nfp_level_k": 137784.0,
-   "unemployment_rate": 4.4,
-   "ahe_mom_pct": 0.19,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-04",
-   "nfp_change_k": 63.0,
-   "nfp_level_k": 137847.0,
-   "unemployment_rate": 4.5,
-   "ahe_mom_pct": 0.34,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-05",
-   "nfp_change_k": 145.0,
-   "nfp_level_k": 137992.0,
-   "unemployment_rate": 4.4,
-   "ahe_mom_pct": 0.24,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-06",
-   "nfp_change_k": 78.0,
-   "nfp_level_k": 138070.0,
-   "unemployment_rate": 4.6,
-   "ahe_mom_pct": 0.53,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-07",
-   "nfp_change_k": -26.0,
-   "nfp_level_k": 138044.0,
-   "unemployment_rate": 4.7,
-   "ahe_mom_pct": -0.05,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-08",
-   "nfp_change_k": -31.0,
-   "nfp_level_k": 138013.0,
-   "unemployment_rate": 4.6,
-   "ahe_mom_pct": 0.29,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-09",
-   "nfp_change_k": 86.0,
-   "nfp_level_k": 138099.0,
-   "unemployment_rate": 4.7,
-   "ahe_mom_pct": 0.19,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-10",
-   "nfp_change_k": 76.0,
-   "nfp_level_k": 138175.0,
-   "unemployment_rate": 4.7,
-   "ahe_mom_pct": 0.1,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-11",
-   "nfp_change_k": 115.0,
-   "nfp_level_k": 138290.0,
-   "unemployment_rate": 4.7,
-   "ahe_mom_pct": 0.28,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
-   "period": "2007-12",
-   "nfp_change_k": 105.0,
-   "nfp_level_k": 138395.0,
-   "unemployment_rate": 5.0,
-   "ahe_mom_pct": 0.19,
-   "ahe_yoy_pct": null,
-   "release_time_utc": null
-  },
-  {
    "period": "2008-01",
-   "nfp_change_k": -4.0,
+   "nfp_change_k": null,
    "nfp_level_k": 138391.0,
    "unemployment_rate": 5.0,
-   "ahe_mom_pct": 0.14,
-   "ahe_yoy_pct": 2.91,
+   "ahe_mom_pct": null,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -126,7 +18,7 @@
    "nfp_level_k": 138329.0,
    "unemployment_rate": 4.9,
    "ahe_mom_pct": 0.38,
-   "ahe_yoy_pct": 2.85,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -135,7 +27,7 @@
    "nfp_level_k": 138259.0,
    "unemployment_rate": 5.1,
    "ahe_mom_pct": 0.42,
-   "ahe_yoy_pct": 3.09,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -144,7 +36,7 @@
    "nfp_level_k": 138040.0,
    "unemployment_rate": 5.0,
    "ahe_mom_pct": 0.09,
-   "ahe_yoy_pct": 2.84,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -153,7 +45,7 @@
    "nfp_level_k": 137851.0,
    "unemployment_rate": 5.4,
    "ahe_mom_pct": 0.42,
-   "ahe_yoy_pct": 3.02,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -162,7 +54,7 @@
    "nfp_level_k": 137700.0,
    "unemployment_rate": 5.6,
    "ahe_mom_pct": 0.23,
-   "ahe_yoy_pct": 2.72,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -171,7 +63,7 @@
    "nfp_level_k": 137497.0,
    "unemployment_rate": 5.8,
    "ahe_mom_pct": 0.37,
-   "ahe_yoy_pct": 3.15,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -180,7 +72,7 @@
    "nfp_level_k": 137211.0,
    "unemployment_rate": 6.1,
    "ahe_mom_pct": 0.46,
-   "ahe_yoy_pct": 3.33,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -189,7 +81,7 @@
    "nfp_level_k": 136760.0,
    "unemployment_rate": 6.1,
    "ahe_mom_pct": 0.14,
-   "ahe_yoy_pct": 3.28,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -198,7 +90,7 @@
    "nfp_level_k": 136291.0,
    "unemployment_rate": 6.5,
    "ahe_mom_pct": 0.14,
-   "ahe_yoy_pct": 3.32,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -207,7 +99,7 @@
    "nfp_level_k": 135541.0,
    "unemployment_rate": 6.8,
    "ahe_mom_pct": 0.46,
-   "ahe_yoy_pct": 3.5,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
@@ -216,7 +108,7 @@
    "nfp_level_k": 134847.0,
    "unemployment_rate": 7.3,
    "ahe_mom_pct": 0.41,
-   "ahe_yoy_pct": 3.73,
+   "ahe_yoy_pct": null,
    "release_time_utc": null
   },
   {
